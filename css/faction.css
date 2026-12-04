@@ -208,20 +208,7 @@
     background: rgba(100, 181, 246, 0.06);
     clip-path: var(--chamfer-md);
     padding: var(--space-5);
-    border-left: 4px solid var(--section-accent);
     transition: all 0.3s ease;
-    position: relative;
-}
-
-.content-section::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 1px;
-    background: linear-gradient(90deg, var(--section-accent), transparent 80%);
-    opacity: 0.4;
 }
 
 .content-section:hover {
@@ -234,14 +221,6 @@
     font-weight: 600;
     margin-bottom: var(--space-3);
     font-family: var(--font-heading);
-    display: flex;
-    align-items: center;
-    gap: var(--space-2);
-}
-
-.content-section h3::before {
-    font-size: var(--text-sm);
-    opacity: 0.8;
 }
 
 .content-section p {
@@ -256,18 +235,8 @@
 
 .content-section li {
     margin-bottom: var(--space-3);
-    padding-left: var(--space-5);
-    position: relative;
     color: var(--text-secondary);
     line-height: 1.5;
-}
-
-.content-section li:before {
-    content: "▶";
-    position: absolute;
-    left: 0;
-    color: var(--section-accent);
-    font-size: var(--text-sm);
 }
 
 /* --- Special Abilities: gold/amber --- */
@@ -278,9 +247,6 @@
 .content-grid > .content-section:nth-child(1):hover {
     background: rgba(255, 193, 7, 0.1);
 }
-.content-grid > .content-section:nth-child(1) h3::before {
-    content: "◆";
-}
 
 /* --- Playstyle: cyan/teal --- */
 .content-grid > .content-section:nth-child(2) {
@@ -289,9 +255,6 @@
 }
 .content-grid > .content-section:nth-child(2):hover {
     background: rgba(79, 195, 247, 0.1);
-}
-.content-grid > .content-section:nth-child(2) h3::before {
-    content: "▸";
 }
 
 /* --- Why It's Fun: magenta/pink --- */
@@ -302,9 +265,6 @@
 .content-grid > .content-section:nth-child(3):hover {
     background: rgba(240, 98, 146, 0.1);
 }
-.content-grid > .content-section:nth-child(3) h3::before {
-    content: "★";
-}
 
 /* --- Starting Assets: soft purple --- */
 .content-grid > .content-section:nth-child(4) {
@@ -313,9 +273,6 @@
 }
 .content-grid > .content-section:nth-child(4):hover {
     background: rgba(187, 134, 252, 0.1);
-}
-.content-grid > .content-section:nth-child(4) h3::before {
-    content: "◈";
 }
 
 /* --- Strengths & Weaknesses container --- */
@@ -331,9 +288,6 @@
 }
 .strengths:hover {
     background: rgba(76, 175, 80, 0.1);
-}
-.strengths h3::before {
-    content: "▲";
 }
 
 /* --- Weaknesses: red --- */
