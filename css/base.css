@@ -45,11 +45,10 @@
     --space-8: 2rem;
     --space-12: 3rem;
 
-    /* Border Radius */
-    --radius-sm: 0.375rem;
-    --radius-md: 0.5rem;
-    --radius-lg: 0.75rem;
-    --radius-xl: 1rem;
+    /* Chamfered corners: top-left and bottom-right cut */
+    --chamfer-sm: polygon(5px 0, 100% 0, 100% calc(100% - 5px), calc(100% - 5px) 100%, 0 100%, 0 5px);
+    --chamfer-md: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+    --chamfer-lg: polygon(18px 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%, 0 18px);
 }
 
 * {
@@ -177,7 +176,7 @@ body::after {
     align-items: center;
     background: rgba(0, 0, 0, 0.8);
     padding: var(--space-4) var(--space-6);
-    border-radius: var(--radius-xl);
+    clip-path: var(--chamfer-lg);
     backdrop-filter: blur(20px);
     border: 1px solid rgba(100, 181, 246, 0.3);
 }
@@ -190,7 +189,6 @@ body::after {
 .indicator {
     width: 12px;
     height: 12px;
-    border-radius: 50%;
     background: rgba(255, 255, 255, 0.3);
     cursor: pointer;
     transition: all 0.3s ease;
@@ -239,7 +237,7 @@ body::after {
     height: auto;
     max-width: 100%;
     max-height: 90vh;
-    border-radius: var(--radius-xl);
+    clip-path: var(--chamfer-lg);
 }
 
 .modal-close {

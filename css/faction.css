@@ -3,7 +3,7 @@
    ============================================ */
 .lore-modal .modal-content {
     background: var(--bg-card);
-    border-radius: var(--radius-xl);
+    clip-path: var(--chamfer-lg);
     max-width: 800px;
     width: 90%;
     max-height: 85vh;
@@ -63,12 +63,10 @@
 
 .lore-body::-webkit-scrollbar-track {
     background: rgba(100, 181, 246, 0.1);
-    border-radius: var(--radius-sm);
 }
 
 .lore-body::-webkit-scrollbar-thumb {
     background: var(--accent-secondary);
-    border-radius: var(--radius-sm);
 }
 
 .lore-body::-webkit-scrollbar-thumb:hover {
@@ -86,7 +84,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 50%;
+    clip-path: var(--chamfer-sm);
     background: rgba(0, 0, 0, 0.5);
     transition: all 0.3s ease;
 }
@@ -121,7 +119,7 @@
     width: 180px;
     height: 180px;
     background: linear-gradient(135deg, var(--bg-secondary), #2a2f4a);
-    border-radius: var(--radius-lg);
+    clip-path: var(--chamfer-md);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -208,7 +206,7 @@
 .content-section {
     --section-accent: var(--accent-secondary);
     background: rgba(100, 181, 246, 0.06);
-    border-radius: var(--radius-md);
+    clip-path: var(--chamfer-md);
     padding: var(--space-5);
     border-left: 4px solid var(--section-accent);
     transition: all 0.3s ease;
@@ -224,7 +222,6 @@
     height: 1px;
     background: linear-gradient(90deg, var(--section-accent), transparent 80%);
     opacity: 0.4;
-    border-radius: var(--radius-md) var(--radius-md) 0 0;
 }
 
 .content-section:hover {
