@@ -9,8 +9,17 @@
     "playstyle": "Aggressive military conquest through superior numbers and firepower. Build massive dreadnought fleets and crush enemies through decisive battles.",
     "fun": "You're the faction everyone fears. Your fleets are bigger, your ships hit harder, and you have resources to replace losses. Perfect for players who love rolling dice and winning through raw power.",
     "assets": "Begin with advanced technologies (Plasma Scoring + Antimass Deflectors) and enough resources to research 2 more technologies in round 1 - something no other faction can match.",
-    "strengths": ["Excellent production capabilities", "Powerful combat abilities", "Large fleet capacity", "Intimidating presence"],
-    "weaknesses": ["Expensive strategy to maintain", "Limited strategic flexibility", "Purely military focus"]
+    "strengths": [
+      "Excellent production capabilities",
+      "Powerful combat abilities",
+      "Large fleet capacity",
+      "Intimidating presence"
+    ],
+    "weaknesses": [
+      "Expensive strategy to maintain",
+      "Limited strategic flexibility",
+      "Purely military focus"
+    ]
   },
   {
     "name": "Federation of Sol",
@@ -21,22 +30,36 @@
     "abilities": "Get an extra action every round. Instantly deploy 2 infantry to any planet you control, and your soldiers are stronger than normal infantry. Your flagship generates free troops automatically.",
     "playstyle": "Aggressive expansion with strong territorial control. Excel at taking and holding planets through superior troop deployment and tactical flexibility.",
     "fun": "Great for players who don't want one rigid strategy. The extra actions help you learn the game without running out of moves, and you can adapt to almost any situation.",
-    "assets": "Good balanced starting position with Neural Motivator and Antimass Deflectors technologies, plus 5 infantry for strong ground presence.",
-    "strengths": ["Very flexible gameplay", "Extra actions per turn", "Excellent ground forces", "Forgiving for beginners"],
-    "weaknesses": ["No major economic bonuses", "Abilities are powerful but not flashy"]
+    "assets": "Good balanced starting position.",
+    "strengths": [
+      "Very flexible gameplay",
+      "Extra actions per turn",
+      "Excellent ground forces",
+      "Forgiving for beginners"
+    ],
+    "weaknesses": [
+      "No major economic bonuses",
+      "Abilities are powerful but not flashy"
+    ]
   },
   {
     "name": "Universities of Jol-Nar",
     "image": "images/jolnar.jpg",
     "detailImage": "images/r_jolnar.jpg",
     "difficulty": "beginner",
-    "identity": "Brilliant aquatic academics who pursue knowledge above warfare - the galaxy's premier researchers and technology developers.",
-    "abilities": "When others research technology, you can also research without paying a token. You can skip requirements when researching non-military tech. Your ships generate trade goods when enemies move near them.",
-    "playstyle": "Economic and technological superiority. Focus on collecting technologies and using superior science to compete despite weaker military.",
-    "fun": "You're the galaxy's mad scientist! Collecting technologies feels rewarding, and out-teching opponents is incredibly satisfying. Great for players who prefer thinking over fighting.",
-    "assets": "Begin with 2 technologies (E-Res Siphons + Neural Motivator) and 4 commodities for strong early trading position.",
-    "strengths": ["Amazing technology acquisition", "Strong economy", "Flexible strategic options"],
-    "weaknesses": ["Combat penalty (-1 to all rolls)", "Vulnerable if attacked early"]
+    "identity": "Brilliant aquatic academics who pursue knowledge above warfare, the galaxy's premier researchers and technology developers.",
+    "abilities": "When others research technology, you can follow for free. You can skip requirements when researching non-military tech. Your ships generate trade goods when enemies move near them.",
+    "playstyle": "Technological superiority. Focus on collecting technologies and using superior science to compete despite weaker military.",
+    "fun": "Less mental overhead than other players since you are not fighting for the technology strategy card at the start of every round. You start weaker than any faction, but if you can tech up fast enough you can snowball out of control.",
+    "assets": "Begin with 2 technologies (E-Res Siphons + Neural Motivator) and a very well defened home system.",
+    "strengths": [
+      "Amazing technology acquisition",
+      "Strong economy",
+      "Flexible strategic options"
+    ],
+    "weaknesses": [
+      "Combat penalty (-1 to all rolls)"
+    ]
   },
   {
     "name": "L1Z1X Mindnet",
@@ -44,12 +67,19 @@
     "detailImage": "images/r_l1z1x.jpg",
     "difficulty": "beginner",
     "identity": "Ancient cybernetic beings who merged with technology to survive, now seeking to assimilate the galaxy through technological superiority.",
-    "abilities": "Capture infrastructure when conquering planets instead of rebuilding it. Bombard a planet every combat round instead of only once at the start. Your dreadnoughts can transport extra units.",
+    "abilities": "Capture infrastructure when conquering planets instead of rebuilding it. Bombard a planet every combat round instead of only once at the start. Your dreadnoughts are stronger in all ways. Research any technology regardless of prerequisites.",
     "playstyle": "Military conquest with technological advancement. Build feared dreadnought fleets and systematically conquer the galaxy while growing stronger.",
-    "fun": "Straightforward \"build dreadnoughts, conquer planets, get stronger\" strategy. Every battle is feared by your opponents, and your robot army theme is very satisfying.",
-    "assets": "Begin with a dreadnought, strong starting technologies (Plasma Scoring + Sarween Tools), and solid production base.",
-    "strengths": ["Excellent military units", "Gains infrastructure from conquest", "Flexible tech research"],
-    "weaknesses": ["Expensive units strain early economy", "Limited non-military options"]
+    "fun": "Straightforward \"build dreadnoughts, conquer planets, get stronger\" strategy.",
+    "assets": "Strong starting technologies, and solid production base.",
+    "strengths": [
+      "Excellent military units",
+      "Gains infrastructure from conquest",
+      "Flexible tech research"
+    ],
+    "weaknesses": [
+      "Expensive units strain early economy",
+      "Limited non-military options"
+    ]
   },
   {
     "name": "Xxcha Kingdom",
@@ -60,22 +90,38 @@
     "abilities": "Peacefully claim empty planets adjacent to your territory using diplomacy. Cancel political agendas and force new votes. Strong defensive capabilities.",
     "playstyle": "Defensive diplomacy focused on politics and negotiation. Build strong defensive positions while winning through political maneuvering rather than combat.",
     "fun": "Perfect for players who enjoy political intrigue over warfare. You're the galaxy's wise peacekeeper, forming alliances and manipulating outcomes through sheer political power.",
-    "assets": "Strong starting fleet with defensive technology (Graviton Laser System) and good balanced resource base.",
-    "strengths": ["Excellent defense capabilities", "Strong political control", "Peaceful expansion options", "Great for learning diplomacy"],
-    "weaknesses": ["Limited offensive power", "Slow military objectives", "Dependent on others for trade"]
+    "assets": "Strong starting fleet with defensive technology and good balanced resource base.",
+    "strengths": [
+      "Excellent defense capabilities",
+      "Strong political control",
+      "Peaceful expansion options",
+      "Great for learning diplomacy"
+    ],
+    "weaknesses": [
+      "Limited offensive power",
+      "Slow at completing military objectives",
+      "Dependent on others for trade"
+    ]
   },
   {
     "name": "Yin Brotherhood",
     "image": "images/yin.jpg",
     "detailImage": "images/r_yin.jpg",
-    "difficulty": "beginner",
+    "difficulty": "intermediate",
     "identity": "Fanatical religious clones who spread their faith across the galaxy, converting enemies to their cause through zealous devotion.",
     "abilities": "Convert enemy infantry to join your side during ground combat. Sacrifice your own ships during space battles to guarantee hits on enemies.",
     "playstyle": "Aggressive ground-focused combat with conversion tactics. Love invasions where you can turn enemy armies to your faith through religious fervor.",
     "fun": "Converting enemies feels incredibly satisfying - nothing beats turning their army against them. The sacrifice mechanic creates exciting tactical decisions.",
     "assets": "Balanced fleet with 4 fighters and strong starting technology (Sarween Tools) for good early production.",
-    "strengths": ["Excellent ground combat through conversion", "Reliable space damage through sacrifice", "Strong infantry focus"],
-    "weaknesses": ["Weaker space fleets", "Sacrifice ability costs ships"]
+    "strengths": [
+      "Excellent ground combat through conversion",
+      "Reliable space damage through sacrifice",
+      "Strong infantry focus"
+    ],
+    "weaknesses": [
+      "Weaker space fleets",
+      "Sacrifice ability costs ships"
+    ]
   },
   {
     "name": "Yssaril Tribes",
@@ -87,21 +133,36 @@
     "playstyle": "Political manipulation and timing control. Play the long game through careful action card management and strategic positioning.",
     "fun": "You're the puppet master pulling strings behind the scenes. The unlimited cards create unique opportunities, and controlling timing keeps opponents guessing.",
     "assets": "Neural Motivator technology for card advantage and balanced starting fleet for steady expansion.",
-    "strengths": ["Excellent action card economy", "Flexible timing control", "Strong late-game political power"],
-    "weaknesses": ["Weaker military capabilities", "Slow expansion", "Requires political awareness"]
+    "strengths": [
+      "Excellent action card economy",
+      "Flexible timing control",
+      "Strong late-game political power"
+    ],
+    "weaknesses": [
+      "Weaker military capabilities",
+      "Slow expansion",
+      "Requires political awareness"
+    ]
   },
   {
     "name": "Emirates of Hacan",
     "image": "images/emirates.jpg",
     "detailImage": "images/r_hacan.jpg",
-    "difficulty": "intermediate",
+    "difficulty": "beginner",
     "identity": "Lion-like master traders who built their civilization on commerce, serving as the galaxy's bankers and deal-makers.",
-    "abilities": "Trade with any player regardless of proximity (others can only trade with neighbors). Refresh commodities for free when trade happens. Start with 6 commodities instead of 3-4.",
-    "playstyle": "Economic diplomacy focused on profitable deals and negotiation. Be the galaxy's central bank while building economic advantages.",
+    "abilities": "Trade with any player regardless of proximity (others can only trade with neighbors). Refresh commodities for free when trade happens. Forcefully swap strategy cards with another player.",
+    "playstyle": "Economic diplomacy focused on profitable deals and negotiation. Through you, anyone can trade with anyone at any time.",
     "fun": "Perfect for social players who love making deals. Every turn involves interesting negotiations, and you're often the kingmaker who tips power balances.",
-    "assets": "Strong starting technologies (Antimass Deflectors + Sarween Tools) and maximum commodity production for immediate trading advantage.",
-    "strengths": ["Excellent economy", "Strong diplomatic position", "Very flexible strategic options"],
-    "weaknesses": ["Weak early military", "Heavily dependent on other players", "Can become target of others"]
+    "assets": "Strong starting technologies (Antimass Deflectors + Sarween Tools). Enough starting units for a smooth round 1.",
+    "strengths": [
+      "Excellent economy",
+      "Strong diplomatic position",
+      "Very flexible strategic options"
+    ],
+    "weaknesses": [
+      "Weak early military",
+      "Heavily dependent on other players"
+    ]
   },
   {
     "name": "Clan of Saar",
@@ -113,8 +174,16 @@
     "playstyle": "Mobile opportunistic expansion. Constantly relocate your civilization, swooping in to claim resources then moving when threatened.",
     "fun": "You play completely differently from static empires. The mobile civilization concept is unique and creates fascinating tactical decisions about positioning.",
     "assets": "Floating space dock and strong carrier fleet for immediate mobile expansion, plus Antimass Deflectors for movement advantage.",
-    "strengths": ["Ultimate mobility", "Can't be eliminated normally", "Extra trade goods", "Unique tactical options"],
-    "weaknesses": ["Can struggle in prolonged conflicts", "Requires active management"]
+    "strengths": [
+      "Ultimate mobility",
+      "Can't be eliminated normally",
+      "Extra trade goods",
+      "Unique tactical options"
+    ],
+    "weaknesses": [
+      "Can struggle in prolonged conflicts",
+      "Requires active management"
+    ]
   },
   {
     "name": "Naalu Collective",
@@ -126,21 +195,34 @@
     "playstyle": "Hit-and-run tactics with superior positioning. Use speed advantage and foresight to strike where enemies are weak while avoiding bad fights.",
     "fun": "You feel like a chess master who sees future moves. Always acting first lets you react to everyone's plans, and escaping danger feels cleverly thematic.",
     "assets": "Sarween Tools, Neural motivator and a good balance of starting ships.",
-    "strengths": ["Always acts first", "Mobile fighters", "Can avoid bad combat", "Good early expansion"],
-    "weaknesses": ["Requires good positioning", "Struggles in late-game slugfests"]
+    "strengths": [
+      "Always acts first",
+      "Mobile fighters",
+      "Can avoid bad combat",
+      "Good early expansion"
+    ],
+    "weaknesses": [
+      "Requires good positioning",
+      "Struggles in late-game slugfests"
+    ]
   },
   {
     "name": "Sardakk N'orr",
     "image": "images/sardakk.jpg",
     "detailImage": "images/r_norr.jpg",
-    "difficulty": "intermediate",
+    "difficulty": "beginner",
     "identity": "Giant warrior insects who live for honorable battle, representing the classic proud warrior race archetype.",
-    "abilities": "+1 to ALL combat rolls in both space and ground battles - they simply fight better than anyone else in every situation.",
-    "playstyle": "Aggressive military conquest through superior combat effectiveness. Fight early and often, using combat bonuses to win battles others would lose.",
-    "fun": "You're the galaxy's apex predators. Every fight gives you better odds, making risky battles winnable. Perfect for players who love direct confrontation.",
+    "abilities": "+1 to ALL combat rolls. Can invade planets by jumping from planet to planet instead of needing ships.",
+    "playstyle": "Aggressive military conquest through superior combat effectiveness. Fight early and often. Upgrade and spam fighters which become dangerous with your +1.",
+    "fun": "You're the galaxy's apex predators. Every fight gives you better odds, making risky battles winnable. You are encouraged to create a massive swarm of small units, which is quite thematic.",
     "assets": "Large starting army (2 carriers, 5 infantry) built purely for invasion and ground combat dominance.",
-    "strengths": ["Superior in all combat", "Intimidating presence", "Can take fights others can't"],
-    "weaknesses": ["No starting technology", "Limited expansion options", "Heavily combat-dependent"]
+    "strengths": [
+      "Superior in all combat",
+      "Intimidating presence"
+    ],
+    "weaknesses": [
+      "No starting technology"
+    ]
   },
   {
     "name": "The Winnu",
@@ -152,8 +234,16 @@
     "playstyle": "All-or-nothing imperial focus. Rush to control the galactic center quickly and hold the galaxy's political center through determination.",
     "fun": "High-risk, high-reward gameplay as the underdog reclaiming their throne. Every game becomes a dramatic race against time with immense tension.",
     "assets": "Can choose any starting technology, limited selection of ships and only 2 infantry.",
-    "strengths": ["Free galactic center access", "Excellent late-game political power", "Immediate defenses when taking center"],
-    "weaknesses": ["Very weak start", "Entirely dependent on galactic center control", "Narrow strategic focus"]
+    "strengths": [
+      "Free galactic center access",
+      "Excellent late-game political power",
+      "Immediate defenses when taking center"
+    ],
+    "weaknesses": [
+      "Very weak start",
+      "Entirely dependent on galactic center control",
+      "Narrow strategic focus"
+    ]
   },
   {
     "name": "The Arborec",
@@ -161,12 +251,20 @@
     "detailImage": "images/r_arborec.jpg",
     "difficulty": "advanced",
     "identity": "Living tree entities who grow their forces organically rather than building industrially, representing nature's slow but inexorable expansion.",
-    "abilities": "Can't build infantry normally - instead get 1 free infantry per round on any planet. Infantry can produce new units, something no other faction can. Infantry can move between nearby planets without ships.",
+    "abilities": "Can't build infantry normally, instead get 1 free infantry per round on any planet. Infantry can produce new units, something no other faction can. Infantry can move between nearby planets without ships.",
     "playstyle": "Defensive economic growth that snowballs into overwhelming numbers. Start weak but become unstoppable through biological multiplication.",
-    "fun": "Watching small seedlings grow into a galactic forest is incredibly satisfying. Very unique gameplay focused on biological growth rather than industrial production.",
+    "fun": "Very unique gameplay focused on making sure everyone ignores you until you snowball out of control.",
     "assets": "Nice and easy to defend home system. Starts with Magen Defense Grid for planetary defense.",
-    "strengths": ["Incredible late-game production", "Excellent planet defense", "Unique tactical flexibility"],
-    "weaknesses": ["Weakest starting position", "Very slow early game", "Vulnerable to early aggression"]
+    "strengths": [
+      "Incredible late-game production",
+      "Excellent planet defense",
+      "Unique tactical flexibility"
+    ],
+    "weaknesses": [
+      "Weakest starting position",
+      "Very slow early game",
+      "Vulnerable to early aggression"
+    ]
   },
   {
     "name": "Embers of Muaat",
@@ -174,12 +272,19 @@
     "detailImage": "images/r_muaat.jpg",
     "difficulty": "advanced",
     "identity": "Beings of living flame who master stellar destruction, beginning the game with the galaxy's only War Sun superweapon.",
-    "abilities": "Spend command tokens to create fighters or destroyers in systems with your War Suns. Can fly through (not stop in) supernovas while others cannot. Start with Prototype War Sun.",
+    "abilities": "Spend command tokens to create fighters or destroyers in systems with your War Suns. Can stop in supernovas while others cannot. Start with Prototype War Sun.",
     "playstyle": "High-risk/high-reward centered on leveraging early War Sun advantage while racing to upgrade it for mobility.",
     "fun": "You begin with a planet-killing superweapon! The psychological impact and raw power creates epic moments perfect for players wanting immediate galactic threat status.",
-    "assets": "Prototype War Sun (slower but devastating), Plasma Scoring technology, but limited early mobility requiring careful positioning.",
-    "strengths": ["Early superweapon access", "Excellent bombardment", "Intimidating presence"],
-    "weaknesses": ["Very slow expansion", "Vulnerable if War Sun is destroyed"]
+    "assets": "Prototype War Sun, but limited early mobility requiring careful positioning.",
+    "strengths": [
+      "Early superweapon access",
+      "Excellent bombardment",
+      "Intimidating presence"
+    ],
+    "weaknesses": [
+      "Very slow expansion",
+      "Very Vulnerable if War Sun is destroyed early"
+    ]
   },
   {
     "name": "Ghosts of Creuss",
@@ -191,8 +296,16 @@
     "playstyle": "Highly mobile hit-and-run tactics through wormhole manipulation. Strike unexpectedly where enemies are weak, then vanish to safety.",
     "fun": "Perfect for players who love spatial puzzles and surprising opponents. Your unique movement creates gameplay no other faction can replicate.",
     "assets": "Gravity Drive technology and special wormhole tokens, plus fleet positioned outside main galaxy for unique strategic positioning.",
-    "strengths": ["Unmatched mobility", "Safe home base", "Can strike anywhere with wormholes"],
-    "weaknesses": ["Limited expansion options", "Dependent on wormhole positions", "Complex spatial decisions"]
+    "strengths": [
+      "Unmatched mobility",
+      "Safe home base",
+      "Can strike anywhere with wormholes"
+    ],
+    "weaknesses": [
+      "Limited expansion options",
+      "Dependent on wormhole positions",
+      "Complex spatial decisions"
+    ]
   },
   {
     "name": "Mentak Coalition",
@@ -203,9 +316,17 @@
     "abilities": "Get free shots before space combat with cruisers/destroyers. Steal trade goods when neighbors get wealthy.",
     "playstyle": "Opportunistic disruption focused on profiting from others' success while using superior early combat capabilities.",
     "fun": "You're are the knife. When people get too powerful you cut them down. Every trade is now a 3-way interaction, where you can negotiate if you will steal their resources or not.",
-    "assets": "Strong combat technologies (Sarween Tools + Plasma Scoring) and balanced fleet optimized for piracy.",
-    "strengths": ["Economic disruption", "Strong early combat", "Easy kingmakers, Highly political"],
-    "weaknesses": ["People hate you if you steal too much", "Complex resource management", "Situational abilities"]
+    "assets": "Strong combat technologies and balanced fleet optimized for piracy.",
+    "strengths": [
+      "Economic disruption",
+      "Strong early combat",
+      "Easy kingmakers, Highly political"
+    ],
+    "weaknesses": [
+      "Everyone hates you",
+      "Complex resource management",
+      "Situational abilities"
+    ]
   },
   {
     "name": "The Nekro Virus",
@@ -213,12 +334,20 @@
     "detailImage": "images/r_nekro.jpg",
     "difficulty": "advanced",
     "identity": "Self-replicating machines that consume and copy everything they encounter, representing the fear of technological assimilation.",
-    "abilities": "Steal technologies by destroying enemy units in combat. Can't research normally - instead get extra actions. Can copy faction abilities through special technologies.",
+    "abilities": "Steal technologies by destroying enemy units in combat. Can't research normally. Can steal faction technologies.",
     "playstyle": "Aggressive expansion focused on constant combat to steal technologies. Must fight continuously to grow stronger through assimilation.",
-    "fun": "You're the terrifying villain that becomes stronger through every victory! Turning enemies' own tech against them is extremely satisfying.",
+    "fun": "You are the only faction in the game that can combine other faction's unique technologies to achieve completely broken combos.",
     "assets": "Strong military fleet including dreadnought for early combat advantage.",
-    "strengths": ["Grows through combat", "Can eventually have any technology", "Very thematic"],
-    "weaknesses": ["Starts with no technology", "Must fight constantly", "Can't vote politically, complex tech management"]
+    "strengths": [
+      "Grows through combat",
+      "Can eventually have any technology",
+      "Very thematic"
+    ],
+    "weaknesses": [
+      "Starts with no technology",
+      "Must fight constantly",
+      "Can't vote politically"
+    ]
   },
   {
     "name": "The Argent Flight",
@@ -230,8 +359,17 @@
     "playstyle": "Political dominance through superior voting power combined with tactical fighter swarms. Strike Wing Alpha destroyers are uniquely powerful and mobile.",
     "fun": "You control galactic politics through voting superiority while commanding elite fighter squadrons. The combination of political leverage and tactical flexibility creates multiple paths to victory.",
     "assets": "Strong starting fleet with carriers, Strike Wing Alpha destroyers, and Neural Motivator technology for action card advantage.",
-    "strengths": ["Overwhelming voting power", "Excellent map control", "Mobile warfare capabilities", "Strong action card synergy"],
-    "weaknesses": ["Vulnerable to area damage", "Relies on action card supply", "Weak against War Suns"]
+    "strengths": [
+      "Overwhelming voting power",
+      "Excellent map control",
+      "Mobile warfare capabilities",
+      "Strong action card synergy"
+    ],
+    "weaknesses": [
+      "Vulnerable to area damage",
+      "Relies on action card supply",
+      "Weak against War Suns"
+    ]
   },
   {
     "name": "The Empyrean",
@@ -243,8 +381,16 @@
     "playstyle": "Flexible map manipulation through frontier token adjacency. Control space by facilitating movement for diplomatic leverage while maintaining personal mobility.",
     "fun": "Gain political influence by offering passage rights while executing your own strategic movements. Your technology allows you to monopolize frontier tokens.",
     "assets": "Good starting resources, Dark Energy Tap technology for frontier exploration.",
-    "strengths": ["Exceptional mobility", "Diplomatic leverage through passage", "Can ignore traditional borders", "Strong economic potential"],
-    "weaknesses": ["Vulnerable home system", "Requires strategic planning"]
+    "strengths": [
+      "Exceptional mobility",
+      "Diplomatic leverage through passage",
+      "Can ignore traditional borders",
+      "Strong economic potential"
+    ],
+    "weaknesses": [
+      "Vulnerable home system",
+      "Requires strategic planning"
+    ]
   },
   {
     "name": "The Mahact Gene-Sorcerers",
@@ -256,8 +402,17 @@
     "playstyle": "Gotta catch them all! Acquire everyone's command tokens to become unstoppable.",
     "fun": "You're the puppet master holding your enemies' command tokens. Each captured leader adds new strategic options, growing stronger as opponents activate systems.",
     "assets": "Strong home system, Bio-Stims technology for command token flexibility, and mechanisms to exploit captured tokens for advantage.",
-    "strengths": ["Scales with opponent strength", "Excellent command token economy", "Starlancer mech can spend opponent tokens", "Disrupts enemy action sequences"],
-    "weaknesses": ["Creates enemies quickly", "Complex ability management", "Dependent on defeating opponents in combat"]
+    "strengths": [
+      "Scales with opponent strength",
+      "Excellent command token economy",
+      "Starlancer mech can spend opponent tokens",
+      "Disrupts enemy action sequences"
+    ],
+    "weaknesses": [
+      "Creates enemies quickly",
+      "Complex ability management",
+      "Dependent on defeating opponents in combat"
+    ]
   },
   {
     "name": "The Naaz-Rokha Alliance",
@@ -269,8 +424,17 @@
     "playstyle": "Aggressive exploration and relic gathering. Excel in hazardous and low-resource systems, converting gathered relics into strategic advantage through technology research.",
     "fun": "You profit from exploration more than anyone else. Your Z-Grav mechs transform into combat-capable ships while retaining mech status, creating unique tactical options.",
     "assets": "Psychoarchaeology and AI Development Algorithm technologies, special explorer mechs that transform into combat forms, and relic-focused economy.",
-    "strengths": ["Superior exploration card generation", "Powerful relic acquisition pipeline", "Mechs provide flexibility in combat", "Thrives in resource-poor systems"],
-    "weaknesses": ["Slower early expansion", "Mech-dependent strategy", "Needs exploration opportunities"]
+    "strengths": [
+      "Superior exploration card generation",
+      "Powerful relic acquisition pipeline",
+      "Mechs provide flexibility in combat",
+      "Thrives in resource-poor systems"
+    ],
+    "weaknesses": [
+      "Slower early expansion",
+      "Mech-dependent strategy",
+      "Needs exploration opportunities"
+    ]
   },
   {
     "name": "The Nomad",
@@ -282,8 +446,15 @@
     "playstyle": "Political manipulation and mobile warfare.",
     "fun": "You're the mysterious wanderer benefiting from political prediction and transactions everywhere. Your flagship is the only one in the game that can become stronger.",
     "assets": "Flagship, Sling Relay technology for movement, extra leader cards for more agent abilities, and strong starting economy.",
-    "strengths": ["Ultimate mobility and unpredictability", "Multiple agents for flexibility", "Strong political leverage"],
-    "weaknesses": ["Your flagship is your powerhouse, but you can only have one.", "Limited production capacity"]
+    "strengths": [
+      "Ultimate mobility and unpredictability",
+      "Multiple agents for flexibility",
+      "Strong political leverage"
+    ],
+    "weaknesses": [
+      "Your flagship is your powerhouse, but you can only have one.",
+      "Limited production capacity"
+    ]
   },
   {
     "name": "The Titans of Ul",
@@ -295,8 +466,16 @@
     "playstyle": "Defensive infrastructure with multi-turn activation sequences. Create an impenetrable fortress of upgraded PDS while converting planets into defensive strongholds.",
     "fun": "You're building a planetary empire of impenetrable defenses. Your PDS networks become combat zones for invaders while your terraformed planets grow stronger.",
     "assets": "Scanlink Drone Network and Antimass Deflectors, Ouranos flagship deployable from PDS, Hecatoncheires mech that replaces PDS placement.",
-    "strengths": ["Exceptional defense capabilities", "PDS units participate in combat", "Strong late game through upgrades", "Elysium provides massive bonuses"],
-    "weaknesses": ["Slow expansion", "High command token consumption"]
+    "strengths": [
+      "Exceptional defense capabilities",
+      "PDS units participate in combat",
+      "Strong late game through upgrades",
+      "Elysium provides massive bonuses"
+    ],
+    "weaknesses": [
+      "Slow expansion",
+      "High command token consumption"
+    ]
   },
   {
     "name": "The Vuil'raith Cabal",
@@ -308,8 +487,16 @@
     "playstyle": "Aggressive combat-focused conquest. Profit from warfare through unit capture, converting enemy losses into your production and technological advantage.",
     "fun": "You're the terrifying alien invaders benefiting from every unit destroyed. Enemy losses fuel your production and technology, making combat losses profitable.",
     "assets": "Decent fleet with Self-assembly Routines as starting technology, which allows your to easily gain mechs.",
-    "strengths": ["Resource generation through combat", "Strong combat capabilities", "Technology research efficiency", "Can participate in politics normally"],
-    "weaknesses": ["Dependent on active combat", "Lack of tempo when not fighting"]
+    "strengths": [
+      "Resource generation through combat",
+      "Strong combat capabilities",
+      "Technology research efficiency",
+      "Can participate in politics normally"
+    ],
+    "weaknesses": [
+      "Dependent on active combat",
+      "Lack of tempo when not fighting"
+    ]
   },
   {
     "name": "Council Keleres",
@@ -321,8 +508,16 @@
     "playstyle": "Adaptive gameplay based on sub-faction choice. Control the political phase through law suspension while building wealth through guaranteed commodity refresh.",
     "fun": "You customize your faction at game start by choosing a founding faction's identity. Your guaranteed commodity economy and law control make you a political powerhouse.",
     "assets": "Home system varies by chosen founding faction (Mentak, Xxcha, or Argent Flight), plus guaranteed technologies and the Council Patronage commodity engine.",
-    "strengths": ["Flexible sub-faction options", "Strong political position", "Guaranteed economic engine", "Law manipulation power"],
-    "weaknesses": ["Target from turn one", "Limited expansion space based on faction choice"]
+    "strengths": [
+      "Flexible sub-faction options",
+      "Strong political position",
+      "Guaranteed economic engine",
+      "Law manipulation power"
+    ],
+    "weaknesses": [
+      "Target from turn one",
+      "Limited expansion space based on faction choice"
+    ]
   },
   {
     "name": "Last Bastion",
@@ -334,8 +529,17 @@
     "playstyle": "Quality over quantity warfare. Make every unit count by galvanizing them, turning small forces into elite squads that punch far above their weight.",
     "fun": "You're the underdog who never gives up. Galvanizing mechanics make every fight feel heroic, and opponents can never discount your forces.",
     "assets": "Balanced fleet with Sarween Tools and Antimass Deflectors, plus built-in abilities to enhance your units' effectiveness.",
-    "strengths": ["Superior unit efficiency", "Can punch above weight class", "Defensive bonuses", "Reliable combat damage"],
-    "weaknesses": ["Vulnerable to attrition", "Needs careful positioning", "Limited expansion speed"]
+    "strengths": [
+      "Superior unit efficiency",
+      "Can punch above weight class",
+      "Defensive bonuses",
+      "Reliable combat damage"
+    ],
+    "weaknesses": [
+      "Vulnerable to attrition",
+      "Needs careful positioning",
+      "Limited expansion speed"
+    ]
   },
   {
     "name": "The Deepwrought Scholarate",
@@ -347,8 +551,17 @@
     "playstyle": "Technology-focused cooperation. Spread across the galaxy through coexistence while building a technological and economic advantage through shared research.",
     "fun": "You can peacefully coexist on enemy planets! The ocean cards and technology sharing create unique diplomatic opportunities and friendly gameplay.",
     "assets": "Good starting technologies and special ocean cards that function as additional planets for resource and influence generation.",
-    "strengths": ["Can coexist on any planet", "Extra resource generation", "Strong technology access", "Excellent diplomacy tools"],
-    "weaknesses": ["Coexistence can be broken", "Weaker military", "Dependent on others"]
+    "strengths": [
+      "Can coexist on any planet",
+      "Extra resource generation",
+      "Strong technology access",
+      "Excellent diplomacy tools"
+    ],
+    "weaknesses": [
+      "Coexistence can be broken",
+      "Weaker military",
+      "Dependent on others"
+    ]
   },
   {
     "name": "The Crimson Rebellion",
@@ -360,8 +573,17 @@
     "playstyle": "Highly mobile hit-and-run warfare. Create breach networks across the galaxy for rapid deployment while replacing losses through dimensional technology.",
     "fun": "You play 4D chess with the game board! Breaches create mind-bending tactical opportunities, and your spatial manipulation keeps enemies guessing.",
     "assets": "Unique destroyer fleet that places breaches, plus technologies for ship replacement and starting breach tokens.",
-    "strengths": ["Extreme mobility", "Instant ship replacement", "Unpredictable positioning", "Can strike anywhere"],
-    "weaknesses": ["Cannot use wormholes", "Breaches can be removed", "Complex spatial management"]
+    "strengths": [
+      "Extreme mobility",
+      "Instant ship replacement",
+      "Unpredictable positioning",
+      "Can strike anywhere"
+    ],
+    "weaknesses": [
+      "Cannot use wormholes",
+      "Breaches can be removed",
+      "Complex spatial management"
+    ]
   },
   {
     "name": "The Ral Nel Consortium",
@@ -373,8 +595,17 @@
     "playstyle": "Ultra-mobile warfare with portable infrastructure. Stay unpredictable through survival instincts and unmatched destroyer speed while collecting action cards.",
     "fun": "Your stuff moves with you! Transporting structures creates amazing tactical flexibility, and being able to unpass keeps opponents on their toes.",
     "assets": "Fast destroyers with movement 3, technologies for mobility, and breakthrough allowing extra action cards.",
-    "strengths": ["Unmatched mobility", "Portable infrastructure", "Action card advantage", "Can unpass"],
-    "weaknesses": ["Fragile structures when transported", "Complex positioning", "Requires micromanagement"]
+    "strengths": [
+      "Unmatched mobility",
+      "Portable infrastructure",
+      "Action card advantage",
+      "Can unpass"
+    ],
+    "weaknesses": [
+      "Fragile structures when transported",
+      "Complex positioning",
+      "Requires micromanagement"
+    ]
   },
   {
     "name": "The Firmament / The Obsidian",
@@ -386,7 +617,17 @@
     "playstyle": "Two-phase gameplay: subtle manipulation as Firmament, then transformation into the Obsidian for devastating puppeteering. Every player becomes your tool.",
     "fun": "You're playing two factions in one! The Firmament-to-Obsidian transformation is dramatic, and puppeting opponents through plot cards is incredibly satisfying.",
     "assets": "Dual faction sheets with completely different abilities. Technologies and leaders that transform when you become the Obsidian.",
-    "strengths": ["Two factions in one", "Can puppet opponents", "Scales with table strength", "Unique transformation mechanic"],
-    "weaknesses": ["Extremely complex", "Weak before transformation", "Difficult plot management", "Requires table knowledge"]
+    "strengths": [
+      "Two factions in one",
+      "Can puppet opponents",
+      "Scales with table strength",
+      "Unique transformation mechanic"
+    ],
+    "weaknesses": [
+      "Extremely complex",
+      "Weak before transformation",
+      "Difficult plot management",
+      "Requires table knowledge"
+    ]
   }
 ]
