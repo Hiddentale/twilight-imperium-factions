@@ -17,7 +17,11 @@ class AudioManager {
     this.userInteracted = false
     this.streamingMode = false
     this.streamingButton = null
+    this.paused = false
+    this.pausedSlide = null
+    this.pauseButton = null
     this.recentlyPlayedHistory = []
+    this.nextRandomIndex = null
     this.historyMaxSize = HISTORY_MAX_SIZE
 
     this.audioFiles = new Map([
@@ -57,6 +61,8 @@ class AudioManager {
   }
 
   async initialize() {
+    this.preloadNextRandom()
+
     const userAgent = navigator.userAgent.toLowerCase()
     const isMobileDevice = /android|webos|iphone|ipad|ipod|blackberry|iemobile|opera mini/i.test(userAgent)
 
@@ -74,6 +80,7 @@ class AudioManager {
         testAudio.src = ''
         this.audioEnabled = true
         this.isMobile = false
+        this.createControlButtons()
       } catch (e) {
         this.isMobile = true
         this.createAudioEnableButton()
@@ -106,14 +113,69 @@ class AudioManager {
     this.audioEnabled = true
     this.userInteracted = true
 
-    if (!this.streamingButton) {
-      this.createStreamingButton()
-      this.createSkipButton()
-    }
+    this.createControlButtons()
 
     if (this.currentSlide !== null && this.currentSlide > 0) {
       await this.playSlideAudio(this.currentSlide)
     }
+  }
+
+  createControlButtons() {
+    if (this.streamingButton) return
+    this.createPauseButton()
+    this.createStreamingButton()
+    this.createSkipButton()
+  }
+
+  createPauseButton() {
+    if (document.getElementById('pause-audio-btn')) return
+
+    const button = document.createElement('button')
+    button.id = 'pause-audio-btn'
+    button.className = 'audio-control-btn pause-audio-btn'
+    button.textContent = 'Pause Music'
+
+    button.addEventListener('click', () => this.togglePause())
+    this.pauseButton = button
+
+    const container = document.querySelector('.audio-controls-container') || document.querySelector('.header')
+    if (container) {
+      container.appendChild(button)
+    }
+  }
+
+  async togglePause() {
+    if (this.paused) {
+      await this.resume()
+    } else {
+      this.pause()
+    }
+  }
+
+  pause() {
+    this.paused = true
+    this.pausedSlide = this.currentSlide
+    if (this.currentAudio) this.currentAudio.pause()
+    if (this.pauseButton) this.pauseButton.textContent = 'Resume Music'
+  }
+
+  async resume() {
+    this.paused = false
+    if (this.pauseButton) this.pauseButton.textContent = 'Pause Music'
+
+    const trackStillCurrent = this.streamingMode || this.currentSlide === this.pausedSlide
+    if (this.currentAudio && trackStillCurrent) {
+      await this.currentAudio.play().catch(() => { })
+    } else if (this.streamingMode) {
+      await this.playRandomMusic()
+    } else {
+      await this.playSlideAudio(this.currentSlide)
+    }
+  }
+
+  clearPause() {
+    this.paused = false
+    if (this.pauseButton) this.pauseButton.textContent = 'Pause Music'
   }
 
   async toggleAudio(button) {
@@ -158,6 +220,7 @@ class AudioManager {
 
     button.addEventListener('click', () => {
       if (this.streamingMode) {
+        this.clearPause()
         this.playRandomMusic()
       }
     })
@@ -170,11 +233,12 @@ class AudioManager {
 
   async toggleStreaming(button) {
     const skipButton = document.getElementById('skip-audio-btn')
+    this.clearPause()
 
     if (this.streamingMode) {
       this.streamingMode = false
       this.recentlyPlayedHistory = []
-      button.textContent = 'Random Music'
+      button.textContent = 'Random Music Mode'
       button.classList.remove('streaming-active')
 
       if (skipButton) skipButton.style.display = 'none'
@@ -185,6 +249,7 @@ class AudioManager {
         this.currentAudio = null
       }
 
+      await this.playSlideAudio(this.currentSlide)
     } else {
       if (!this.audioEnabled) {
         this.audioEnabled = true
@@ -201,36 +266,31 @@ class AudioManager {
     }
   }
 
+  getRandomIndex() {
+    const allIndices = [...this.audioFiles.keys()]
+    let available = allIndices.filter(i => !this.recentlyPlayedHistory.includes(i) && !this.failedAudioFiles.has(i))
+    if (available.length === 0) available = allIndices
+    return available[Math.floor(Math.random() * available.length)]
+  }
+
+  preloadNextRandom() {
+    this.nextRandomIndex = this.getRandomIndex()
+    this.loadAudioForSlide(this.nextRandomIndex + 1).catch(() => {
+      if (this.failedAudioFiles.size < this.audioFiles.size) this.preloadNextRandom()
+    })
+  }
+
   async playRandomMusic() {
-    if (!this.streamingMode) return
+    if (!this.streamingMode || this.paused) return
 
-    const totalSongs = this.audioFiles.size
-    const availableIndices = []
-
-    for (let i = 0; i < totalSongs; i++) {
-      if (!this.recentlyPlayedHistory.includes(i)) {
-        availableIndices.push(i)
-      }
-    }
-
-    if (availableIndices.length === 0) {
-      const lastPlayed = this.recentlyPlayedHistory[this.recentlyPlayedHistory.length - 1]
-      this.recentlyPlayedHistory = lastPlayed !== undefined ? [lastPlayed] : []
-
-      for (let i = 0; i < totalSongs; i++) {
-        if (!this.recentlyPlayedHistory.includes(i)) {
-          availableIndices.push(i)
-        }
-      }
-    }
-
-    const randomIndex = availableIndices[Math.floor(Math.random() * availableIndices.length)]
+    const randomIndex = this.nextRandomIndex ?? this.getRandomIndex()
     const randomSlide = randomIndex + 1
 
     this.recentlyPlayedHistory.push(randomIndex)
     if (this.recentlyPlayedHistory.length > this.historyMaxSize) {
       this.recentlyPlayedHistory.shift()
     }
+    this.preloadNextRandom()
 
     try {
       await this.loadAudioForSlide(randomSlide)
@@ -301,7 +361,7 @@ class AudioManager {
       const handleLoaded = () => {
         this.audioElements.set(audioIndex, audio)
         this.loadingAudio.delete(audioIndex)
-        audio.removeEventListener('canplaythrough', handleLoaded)
+        audio.removeEventListener('canplay', handleLoaded)
         audio.removeEventListener('error', handleError)
         resolve()
       }
@@ -309,18 +369,18 @@ class AudioManager {
       const handleError = () => {
         this.failedAudioFiles.add(audioIndex)
         this.loadingAudio.delete(audioIndex)
-        audio.removeEventListener('canplaythrough', handleLoaded)
+        audio.removeEventListener('canplay', handleLoaded)
         audio.removeEventListener('error', handleError)
         reject(new Error(`Failed to load audio file`))
       }
 
-      audio.addEventListener('canplaythrough', handleLoaded, { once: true })
+      audio.addEventListener('canplay', handleLoaded, { once: true })
       audio.addEventListener('error', handleError, { once: true })
 
       audio.addEventListener('ended', () => {
         if (audio === this.currentAudio) {
           audio.currentTime = 0
-          audio.play().catch(() => {})
+          audio.play().catch(() => { })
         }
       })
 
@@ -339,18 +399,18 @@ class AudioManager {
     const totalSlides = this.audioFiles.size + 1
 
     if (currentSlideIndex < totalSlides - 1) {
-      this.loadAudioForSlide(currentSlideIndex + 1).catch(() => {})
+      this.loadAudioForSlide(currentSlideIndex + 1).catch(() => { })
     }
 
     if (currentSlideIndex > 1) {
-      this.loadAudioForSlide(currentSlideIndex - 1).catch(() => {})
+      this.loadAudioForSlide(currentSlideIndex - 1).catch(() => { })
     }
   }
 
   async playSlideAudio(slideIndex) {
     this.currentSlide = slideIndex
 
-    if (this.streamingMode) return
+    if (this.streamingMode || this.paused) return
 
     if (!this.audioEnabled) return
 

@@ -173,6 +173,13 @@
     }
 }
 
+/* Below this width the title pushes the navigation controls off-screen. */
+@media (max-width: 949px) {
+    .header h1 {
+        display: none;
+    }
+}
+
 /* ============================================
    MEDIA QUERIES - MOBILE
    ============================================ */
@@ -185,15 +192,9 @@
         align-items: center;
     }
 
-    .header h1 {
-        display: none;
-    }
-
     .audio-controls-container {
-        margin-left: auto;
-        display: flex;
-        gap: var(--space-2);
-        flex-shrink: 0;
+        right: var(--space-4);
+        bottom: var(--space-4);
     }
 
     .audio-control-btn {
@@ -208,6 +209,7 @@
         width: auto;
     }
 
+    .pause-audio-btn,
     .streaming-audio-btn,
     .skip-audio-btn {
         flex-shrink: 1;
@@ -301,7 +303,6 @@
         flex: 1;
         min-width: 0;
     }
-
     .view-details-btn {
         width: 100%;
         margin-top: var(--space-3);

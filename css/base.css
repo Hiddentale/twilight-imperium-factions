@@ -163,6 +163,25 @@ body::after {
     flex-shrink: 0;
 }
 
+.crumb-home {
+    color: var(--text-muted);
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.crumb-home:hover {
+    color: var(--accent-secondary);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.crumb-sep {
+    color: var(--text-muted);
+    font-weight: 400;
+    margin: 0 0.6em;
+}
+
 /* ============================================
    LAYOUT - NAVIGATION
    ============================================ */
